@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мои проекты</title>
+<style>
+  :root { --orange:#d97706; --bg:#f7f9fc; --card:#ffffff; --text:#1e222a; --muted:#646c76; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+         background:var(--bg); color:var(--text); }
+  .wrap { max-width:900px; margin:0 auto; padding:48px 20px 64px; }
+  h1 { font-size:30px; margin:0 0 6px; }
+  .sub { color:var(--muted); margin:0 0 36px; font-size:16px; }
+  .card { background:var(--card); border:1px solid #e6ebf2; border-radius:18px;
+          padding:24px; box-shadow:0 6px 22px rgba(20,30,50,.06); margin-bottom:24px; }
+  .card .row { display:flex; gap:20px; align-items:center; flex-wrap:wrap; }
+  .thumb { width:120px; height:120px; border-radius:14px; overflow:hidden;
+           background:var(--orange); display:flex; align-items:center; justify-content:center;
+           font-size:58px; color:#fff; flex:0 0 auto; }
+  .thumb img { width:100%; height:100%; object-fit:cover; }
+  .info { flex:1 1 260px; }
+  .info h2 { margin:0 0 6px; font-size:22px; }
+  .info p { margin:0 0 14px; color:var(--muted); line-height:1.5; }
+  .tags { display:flex; gap:8px; flex-wrap:wrap; }
+  .tag { background:#f0f3f8; border-radius:20px; padding:4px 12px; font-size:13px; color:var(--text); }
+  .btn { display:inline-block; background:var(--orange); color:#fff; text-decoration:none;
+         padding:9px 18px; border-radius:22px; font-weight:600; margin-top:12px; }
+  .btn:hover { filter:brightness(1.07); }
+  .foot { color:var(--muted); font-size:13px; margin-top:36px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Мои проекты</h1>
+  <p class="sub">Наработки и инструменты, которые я делаю и дорабатываю.</p>
+
+  <div class="card">
+    <div class="row">
+      <div class="thumb"><img src="hero.png" alt="Мой микрофон"></div>
+      <div class="info">
+        <h2>🎙️ Мой микрофон</h2>
+        <p>Удобная бесплатная альтернатива штатного микрофона для DeepSeek Harness —
+           push-to-talk голосовой ввод: нажал клавишу, проговорил, и текст сам
+           вставляется и отправляется в окно агента. Распознавание локальное (Whisper).</p>
+        <div class="tags">
+          <span class="tag">Python</span>
+          <span class="tag">Whisper</span>
+          <span class="tag">GPU</span>
+          <span class="tag">Windows</span>
+        </div>
+        <a class="btn" href="https://github.com/LiveAsha/moi-mikrofon">Смотреть исходники</a>
+      </div>
+    </div>
+  </div>
+
+  <p class="foot">Проекты добавляются постепенно. Исходники открыты, лицензия MIT.</p>
+</div>
+</body>
+</html>
